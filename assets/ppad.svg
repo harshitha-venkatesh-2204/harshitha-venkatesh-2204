@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img">
+<title>ppad-self-low</title>
+<rect width="120" height="120" rx="26" fill="#5f4f82"/>
+<rect x="24" y="28" width="80" height="74" rx="8" fill="#2c2444" opacity=".45"/>
+<rect x="19" y="21" width="80" height="74" rx="8" fill="#fff"/>
+<path d="M34 42H84V74H58M64 68.5l-5.5 5.5l5.5 5.5" fill="none" stroke="#2b2440" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="34" cy="42" r="6" fill="#fff" stroke="#2b2440" stroke-width="2.6"/>
+<circle cx="59" cy="42" r="4.5" fill="#2b2440"/>
+<circle cx="84" cy="42" r="4.5" fill="#2b2440"/>
+<circle cx="84" cy="74" r="4.5" fill="#2b2440"/>
+<circle cx="45" cy="74" r="9" fill="#f4e4a6" stroke="#2b2440" stroke-width="2.6"/>
+</svg>
