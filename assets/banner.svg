@@ -2,7 +2,7 @@
 <title>Harshitha Venkatesh, AI Engineer</title>
 <style>
 text{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#24124d}
-.n{font:700 92px Georgia,'Times New Roman',serif;fill:#fff}
+.n{font:700 86px Georgia,'Times New Roman',serif;fill:#fff}
 .r{font-size:31px;font-weight:600;fill:#ddd6fe}
 .p{font-size:21px;fill:#ede9fe}
 .c{font-size:18px}
@@ -15,11 +15,11 @@ text{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;f
 @media (prefers-reduced-motion:reduce){.h,.g{animation:none}}
 </style>
 <rect width="1200" height="400" rx="28" fill="#5b21b6"/>
-<text class="n" x="60" y="146">Harshitha</text>
-<text class="n" x="60" y="238">Venkatesh</text>
-<text class="r" x="64" y="296">AI Engineer</text>
-<text class="p" x="64" y="340">I check whether what a model wrote</text>
-<text class="p" x="64" y="368">matches its source.</text>
+<text class="n" x="60" y="119">Harshitha</text>
+<text class="n" x="60" y="205">Venkatesh</text>
+<text class="r" x="64" y="261">AI Engineer</text>
+<text class="p" x="64" y="305">I check whether what a model wrote</text>
+<text class="p" x="64" y="333">matches its source.</text>
 <g transform="rotate(4 900 200)">
 <rect x="650" y="48" width="500" height="300" rx="12" fill="#c4b5fd"/>
 <text class="m" x="676" y="78">Policy</text>
