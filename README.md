@@ -21,6 +21,10 @@ Lately, checkers: small programs that take a model's output and its source and s
 <td width="100" align="center"><a href="https://github.com/harshitha-venkatesh-2204/ppad-self-low"><img src="assets/ppad.svg" width="72" alt="ppad-self-low"></a></td>
 <td><b><a href="https://github.com/harshitha-venkatesh-2204/ppad-self-low">ppad-self-low</a></b> is a proof that PPAD with a PPAD oracle is still PPAD. The combinatorial core is checked in Lean 4. No outside expert has reviewed it yet.</td>
 </tr>
+<tr>
+<td width="100" align="center"><a href="https://github.com/harshitha-venkatesh-2204/claude-skills"><img src="assets/skills.svg" width="72" alt="claude-skills"></a></td>
+<td><b><a href="https://github.com/harshitha-venkatesh-2204/claude-skills">claude-skills</a></b> is where I keep small skills for Claude. Each one comes with the example it was tested on and the output of that test. The first, number-gate, checks every number in a note against its source table with the Level 1 rules from NumGate.</td>
+</tr>
 </table>
 
 ## Tech stack
