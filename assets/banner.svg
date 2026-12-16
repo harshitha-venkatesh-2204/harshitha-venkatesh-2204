@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img">
 <title>Harshitha Venkatesh, AI Engineer</title>
 <style>
-text{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#24124d}
+text{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#2b2440}
 .n{font:700 86px Georgia,'Times New Roman',serif;fill:#fff}
-.r{font-size:31px;font-weight:600;fill:#ddd6fe}
-.p{font-size:21px;fill:#ede9fe}
+.r{font-size:31px;font-weight:600;fill:#ddd6ee}
+.p{font-size:21px;fill:#ece8f5}
 .c{font-size:18px}
 .k{font-size:13.5px;font-weight:700;text-anchor:middle}
 .m{font-size:14px;font-weight:600;opacity:.55}
@@ -14,32 +14,32 @@ text{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;f
 @keyframes f{from{opacity:0}}
 @media (prefers-reduced-motion:reduce){.h,.g{animation:none}}
 </style>
-<rect width="1200" height="400" rx="28" fill="#5b21b6"/>
+<rect width="1200" height="400" rx="28" fill="#5f4f82"/>
 <text class="n" x="60" y="119">Harshitha</text>
 <text class="n" x="60" y="205">Venkatesh</text>
 <text class="r" x="64" y="261">AI Engineer</text>
 <text class="p" x="64" y="305">I check whether what a model wrote</text>
 <text class="p" x="64" y="333">matches its source.</text>
 <g transform="rotate(4 900 200)">
-<rect x="650" y="48" width="500" height="300" rx="12" fill="#c4b5fd"/>
+<rect x="650" y="48" width="500" height="300" rx="12" fill="#cfc8e3"/>
 <text class="m" x="676" y="78">Policy</text>
-<rect x="740" y="67" width="150" height="7" rx="3.5" fill="#24124d" opacity=".18"/>
+<rect x="740" y="67" width="150" height="7" rx="3.5" fill="#2b2440" opacity=".18"/>
 </g>
 <g transform="rotate(-1.5 880 214)">
-<rect x="610" y="92" width="556" height="262" rx="12" fill="#3b0764" opacity=".45"/>
+<rect x="610" y="92" width="556" height="262" rx="12" fill="#2c2444" opacity=".45"/>
 <rect x="602" y="82" width="556" height="262" rx="12" fill="#fff"/>
 <text class="m" x="630" y="118">Answer</text>
-<path class="h" style="animation-delay:.5s" stroke="#9ef0bf" d="M626 157q190 -4 384 1"/>
-<path class="h" style="animation-delay:1.1s" stroke="#ffe566" d="M626 203q170 3 354 -1"/>
-<path class="h" style="animation-delay:1.7s" stroke="#ffc890" d="M626 249q150 -3 303 1"/>
-<path class="h" style="animation-delay:2.3s" stroke="#ffb5d8" d="M626 295q140 3 274 0"/>
+<path class="h" style="animation-delay:.5s" stroke="#bfe3cb" d="M626 157q190 -4 384 1"/>
+<path class="h" style="animation-delay:1.1s" stroke="#f4e4a6" d="M626 203q170 3 354 -1"/>
+<path class="h" style="animation-delay:1.7s" stroke="#f3d0ad" d="M626 249q150 -3 303 1"/>
+<path class="h" style="animation-delay:2.3s" stroke="#efc6d8" d="M626 295q140 3 274 0"/>
 <text class="c" x="632" y="163" textLength="372" lengthAdjust="spacingAndGlyphs">Unused items can be returned within 30 days.</text>
 <text class="c" x="632" y="209" textLength="342" lengthAdjust="spacingAndGlyphs">Returns need the packaging and a receipt.</text>
 <text class="c" x="632" y="255" textLength="291" lengthAdjust="spacingAndGlyphs">Gift wrapping is free on every order.</text>
 <text class="c" x="632" y="301" textLength="262" lengthAdjust="spacingAndGlyphs">Final sale items can be returned.</text>
-<g class="g" style="animation-delay:1s"><rect x="1034" y="144" width="108" height="26" rx="13" fill="#5fe3a1"/><text class="k" x="1088" y="161.5">supported</text></g>
-<g class="g" style="animation-delay:1.6s"><rect x="1034" y="190" width="108" height="26" rx="13" fill="#fcd34d"/><text class="k" x="1088" y="207.5">partial</text></g>
-<g class="g" style="animation-delay:2.2s"><rect x="1034" y="236" width="108" height="26" rx="13" fill="#fdba74"/><text class="k" x="1088" y="253.5">unsupported</text></g>
-<g class="g" style="animation-delay:2.8s"><rect x="1034" y="282" width="108" height="26" rx="13" fill="#f9a8d4"/><text class="k" x="1088" y="299.5">contradicted</text></g>
+<g class="g" style="animation-delay:1s"><rect x="1034" y="144" width="108" height="26" rx="13" fill="#97d3ad"/><text class="k" x="1088" y="161.5">supported</text></g>
+<g class="g" style="animation-delay:1.6s"><rect x="1034" y="190" width="108" height="26" rx="13" fill="#ead07a"/><text class="k" x="1088" y="207.5">partial</text></g>
+<g class="g" style="animation-delay:2.2s"><rect x="1034" y="236" width="108" height="26" rx="13" fill="#e8b98b"/><text class="k" x="1088" y="253.5">unsupported</text></g>
+<g class="g" style="animation-delay:2.8s"><rect x="1034" y="282" width="108" height="26" rx="13" fill="#e2a9c4"/><text class="k" x="1088" y="299.5">contradicted</text></g>
 </g>
 </svg>
